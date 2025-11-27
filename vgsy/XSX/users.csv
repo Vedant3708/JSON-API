@@ -1,0 +1,6 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender,phone.work,phone.home
+Rohit,Prasad,35,A-563 Rakshak Society,New Pune Road,Pune,Maharashtra,male,9876543210,9876543211
+Priya,Sharma,28,Flat 12 B Wing,Sector 15,Kolkata,West Bengal,female,9876543212,9876543213
+Amit,Kumar,42,House 45 Green Park,Main Road,Mumbai,Maharashtra,male,9876543214,9876543215
+Sita,Patel,19,3rd Floor Blue Sky Apt,Near Mall,Delhi,Delhi,female,9876543216,9876543217
+Raj,Singh,65,Villa 7 Lake View,Old City,Chennai,Tamil Nadu,male,9876543218,9876543219
